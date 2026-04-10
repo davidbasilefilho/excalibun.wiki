@@ -43,7 +43,7 @@ Verify latest versions and breaking changes before making recommendations.
 
 ### Style
 
-Follow [FORMAT.md](FORMAT.md) conventions:
+Follow [FORMAT](FORMAT) conventions:
 
 - All headings use **Title Case**
 - Every page includes a hierarchical **Table of Contents**

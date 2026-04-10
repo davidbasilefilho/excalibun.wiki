@@ -2,7 +2,7 @@
 
 ## FILE NAMING
 
-All page files use **UPPERCASE** naming (e.g., `GOAL.md`, `HOME.md`).
+All page files use **UPPERCASE** naming (e.g., `GOAL`, `HOME`).
 
 ## HEADINGS
 

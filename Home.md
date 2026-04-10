@@ -26,12 +26,12 @@ Excalidraw has accumulated technical debt and cloud dependencies. Excalibun addr
 
 Four pillars inform every decision:
 
-1. **[STABLE PACKAGES](PILLARS.md#stable-packages)**: No pre-release dependencies
-2. **[FAST PACKAGES](PILLARS.md#fast-packages)**: Performance-first toolchain
-3. **[MINIMALISM](PILLARS.md#minimalism)**: Less code, fewer bugs
-4. **[SECURITY](PILLARS.md#security)**: Thorough testing, regular audits
+1. **[STABLE PACKAGES](PILLARS#stable-packages)**: No pre-release dependencies
+2. **[FAST PACKAGES](PILLARS#fast-packages)**: Performance-first toolchain
+3. **[MINIMALISM](PILLARS#minimalism)**: Less code, fewer bugs
+4. **[SECURITY](PILLARS#security)**: Thorough testing, regular audits
 
-See [GOAL.md](GOAL.md) for the modernization roadmap.
+See [GOAL](GOAL) for the modernization roadmap.
 
 ---
 
@@ -47,6 +47,6 @@ bun run dev
 
 ## DOCUMENTATION
 
-- [GOAL.md](GOAL.md): Project goals and roadmap
-- [PILLARS.md](PILLARS.md): Foundational principles
-- [FORMAT.md](FORMAT.md): Wiki conventions and style
+- [GOAL](GOAL): Project goals and roadmap
+- [PILLARS](PILLARS): Foundational principles
+- [FORMAT](FORMAT): Wiki conventions and style
