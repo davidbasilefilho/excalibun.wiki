@@ -2,15 +2,15 @@
 
 ## FILE NAMING
 
-- All page files use **UPPERCASE** naming (e.g., `GOAL.md`, `HOME.md`)
+All page files use **UPPERCASE** naming (e.g., `GOAL.md`, `HOME.md`).
 
 ## HEADINGS
 
-- All headings use **Title Case** (capitalize major words)
+All headings use **Title Case** (capitalize major words).
 
 ## TABLE OF CONTENTS
 
-Every page must include a hierarchical TOC at the top:
+Every page includes a hierarchical TOC:
 
 ```
 ## TABLE OF CONTENTS
@@ -21,10 +21,8 @@ Every page must include a hierarchical TOC at the top:
 2. [TOP LEVEL](#top-level-id)
 ```
 
-- Use `---` separator after the TOC
-- Use `##` for top-level headings (H2)
-- Use `###` for sub-headings (H3)
+Use `---` separator after the TOC. Use `##` for top-level headings and `###` for sub-headings.
 
 ## FILE PATHS
 
-File paths in content should use backticks for inline code and be relative when possible.
+File paths in content use backticks for inline code and are relative when possible.

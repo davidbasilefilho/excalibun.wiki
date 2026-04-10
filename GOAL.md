@@ -17,18 +17,16 @@ Improve security, performance, and developer experience by modernizing the toolc
 
 ### MODERNIZE THE STACK
 
-| Before                | After               |
-| --------------------- | ------------------- |
-| Node.js + npm         | Bun                 |
-| dotenv                | Bun.secrets         |
-| Prettier + ESLint     | oxc                 |
-| Husky + lint-staged   | lefthook            |
-| Vite 5                | Vite 8 + Rolldown   |
-| TypeScript 5          | TypeScript 6        |
-| Outdated dependencies | Up-to-date packages |
+| Before              | After               |
+| ------------------- | ------------------- |
+| Node.js + npm       | Bun                 |
+| dotenv              | Bun.secrets         |
+| Prettier + ESLint   | oxc                 |
+| Husky + lint-staged | lefthook            |
+| Vite 5              | Vite 8 + Rolldown   |
+| TypeScript 5        | TypeScript 6        |
+| Outdated deps       | Up-to-date packages |
 
 ### FOCUS ON SELF-HOSTING
 
-- Remove cloud-specific infrastructure
-- Everything works self-hosted
-- Community-driven development
+Remove cloud-specific infrastructure. Everything works self-hosted.
